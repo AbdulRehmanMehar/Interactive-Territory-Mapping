@@ -34,7 +34,8 @@ A Next.js application for visualizing and managing geographic territories using 
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/AbdulRehmanMehar/Interactive-Territory-Mapping.git
+cd Interactive-Territory-Mapping
 
 # Install dependencies
 npm install
